@@ -1,0 +1,22 @@
+GET http://localhost:3333/api/produtos
+
+### Endpoint POST /api/produtos
+POST http://localhost:3333/api/produtos
+Content-Type: application/json
+
+{
+    "nome": "Produto C",
+    "preco": 45.2
+}
+
+### Endpoint GET /api/produtos/{1}
+PUT http://localhost:3333/api/produtos/1
+Content-Type: application/json
+
+{
+    "nome": "Produto Atualizado",
+    "preco": 55.0
+}
+
+### Endpoint DELETE /api/produtos/{1}
+DELETE http://localhost:3333/api/produtos/1
